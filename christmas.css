@@ -236,3 +236,14 @@ html:fullscreen :is(.topbar,.intro,.control-panel,.scene-caption,.shape-dock,foo
   #photo-dialog .photo-caption{display:none}
   #large-photo{max-height:53dvh}
 }
+.touch-hands #connection{display:none}
+#mobile-feedback:not([hidden]){
+  display:block;margin:7px 0 0 auto;padding:5px 9px;background:rgba(7,23,16,.91);
+  font-size:12px;line-height:1.5;color:#f3d699;text-align:center;max-width:min(280px,76vw);
+  width:fit-content;border-radius:8px;box-shadow:0 2px 8px #0003;pointer-events:none
+}
+#mobile-feedback.retry{color:#ffdbb2;background:#481f17}
+@media(max-width:760px){
+  .touch-hands #camera-inset{bottom:200px;right:10px}
+  .touch-hands #camera-inset video{aspect-ratio:4/3}
+}
